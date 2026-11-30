@@ -1,4 +1,7 @@
 {
-  "version": "1.3.5",
-  "changelog": "1. 优化更新网络，增加备用节点\n2. 修复断网时误报最新版本的问题"
+  "version": "1.3.7",
+  "changelog": "优化系统稳定性及更新体验。",
+  "download_url": "https://gh-proxy.com/https://github.com/jamy411/douduola-updates/releases/download/v1.3.7/Douduola_v1.3.7_full.zip",
+  "sha256": "6aceed8cc4b793f509ac6b42df888225951350764f596c58b460063af0e22557",
+  "is_full": true
 }
