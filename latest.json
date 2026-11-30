@@ -1,7 +1,7 @@
 {
-  "version": "1.4.0",
+  "version": "1.4.1",
   "changelog": "优化系统稳定性及更新体验。",
-  "download_url": "https://gh-proxy.com/https://github.com/jamy411/douduola-updates/releases/download/v1.4.0/Douduola_v1.4.0_full.zip",
-  "sha256": "dfcc30d505e6fc122b375a4a5b78e70d7b0e1d07c0f87e7f55f715f20888c182",
-  "is_full": true
+  "download_url": "https://gh-proxy.com/https://github.com/jamy411/douduola-updates/releases/download/v1.4.1/Douduola_v1.4.1_core.zip",
+  "sha256": "cedae5b7643d03c84fd3ccd04c2974861f4ddb940929c5af8005a31839022c07",
+  "is_full": false
 }
