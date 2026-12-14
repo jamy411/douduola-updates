@@ -1,7 +1,7 @@
 {
-  "version": "1.5.9",
-  "changelog": "【1.5.9 更新】\n1. 修复京东扫码登录后无提示、关闭浏览器后账号未保存到号池的问题：兼容京东新版登录 Cookie（thor+pin）\n2. 优化京东登录检测：读取完整京东域 Cookie，扫码成功后自动保存账号并自动关闭浏览器\n3. 手动关闭登录浏览器时立即提示“登录未完成”并清理占位记录，不再空转等待\n4. 修复账号保活、导入去重与昵称提取对京东新版 Cookie 的兼容",
-  "download_url": "https://github.com/jamy411/douduola-updates/releases/download/v1.5.9/app_v1.5.9.zip",
-  "sha256": "440f015c60bfb64512bcff16f05bdcc330846aceb71a64db3d83f946790e3315",
+  "version": "1.5.10",
+  "changelog": "【1.5.10 更新】\n1. 修复京东号池点击「打开」后列表不自动刷新、账号状态显示滞后的问题\n2. 打开失败时显示具体错误提示",
+  "download_url": "https://github.com/jamy411/douduola-updates/releases/download/v1.5.10/app_v1.5.10.zip",
+  "sha256": "4e82a6699d153511bfa3e814137dc6e6f686115ed18ce2b3d8d00d1c07446e87",
   "is_full": false
 }
