@@ -1,7 +1,7 @@
 {
-  "version": "1.5.8",
-  "changelog": "【1.5.8 更新】\n1. 新增「京东号池」页面：支持扫码添加京东号、批量导入/导出 CK、代理预设、检测 CK 状态、分组管理\n2. JD 智能选品页支持多账号独立环境：在京东号池“选品页”列勾选最多 3 个账号，选品页显示对应账号按钮（JD-备注名），点击即用该账号独立环境打开浏览器，切换自动关闭旧窗口不串号，当前使用账号高亮显示\n3. 优化京东账号保活：打开/切换账号优先使用浏览器已续期的最新登录态并自动回写号池，避免旧 Cookie 覆盖导致掉登录\n4. 兼容旧单账号模式：号池没有启用账号时自动回退原临时环境，不影响一键自动发布",
-  "download_url": "https://github.com/jamy411/douduola-updates/releases/download/v1.5.8/app_v1.5.8.zip",
-  "sha256": "c769ba92e0f4a6e644384aed1b48154ee21de67284942e96ba30e2d099103cb1",
+  "version": "1.5.9",
+  "changelog": "【1.5.9 更新】\n1. 修复京东扫码登录后无提示、关闭浏览器后账号未保存到号池的问题：兼容京东新版登录 Cookie（thor+pin）\n2. 优化京东登录检测：读取完整京东域 Cookie，扫码成功后自动保存账号并自动关闭浏览器\n3. 手动关闭登录浏览器时立即提示“登录未完成”并清理占位记录，不再空转等待\n4. 修复账号保活、导入去重与昵称提取对京东新版 Cookie 的兼容",
+  "download_url": "https://github.com/jamy411/douduola-updates/releases/download/v1.5.9/app_v1.5.9.zip",
+  "sha256": "440f015c60bfb64512bcff16f05bdcc330846aceb71a64db3d83f946790e3315",
   "is_full": false
 }
