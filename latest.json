@@ -1,7 +1,7 @@
 {
-  "version": "1.5.6",
-  "changelog": "优化系统稳定性及更新体验。",
-  "download_url": "https://github.com/jamy411/douduola-updates/releases/download/v1.5.6/app_v1.5.6.zip",
-  "sha256": "3a5f16826aa8168aeaca2fe36f445a0cb1a728165ff5a2238f05073f7246b593",
+  "version": "1.5.7",
+  "changelog": "【1.5.7 更新】\n1. 修复点击「立即重启」后软件不重启、更新不生效的问题（更新脚本不再误杀自身，确保替换文件并重新启动）\n2. 优化启动检查更新：多个更新节点并发检测，不再长时间卡在“正在检查更新”\n3. 修复任务运行期间点击「启用/禁用」可能导致号池被清空的问题（号池原子写入、自动备份 .bak、读写加锁、异常自动恢复）\n4. 优化更新重启提示：未自动重启时会提示手动关闭软件后重新打开",
+  "download_url": "https://github.com/jamy411/douduola-updates/releases/download/v1.5.7/app_v1.5.7.zip",
+  "sha256": "030c839330bd6b1c777fd1e7d6b7cf8602a688db34d18470f28a8792de937145",
   "is_full": false
 }
