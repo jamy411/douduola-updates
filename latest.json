@@ -1,7 +1,7 @@
 {
-  "version": "1.5.11",
+  "version": "1.5.12",
   "changelog": "优化系统稳定性及更新体验。",
-  "download_url": "https://github.com/jamy411/douduola-updates/releases/download/v1.5.11/app_v1.5.11.zip",
-  "sha256": "2a54f3f22179f2aa7b17d566c7fe25e05fc6d71cee922e802609710444371d45",
+  "download_url": "https://github.com/jamy411/douduola-updates/releases/download/v1.5.12/app_v1.5.12.zip",
+  "sha256": "a10adf8a87802113bcd23c935fb69b064272aa9f3f32c68b58735401640bb5f6",
   "is_full": false
 }
