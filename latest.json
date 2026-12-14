@@ -1,7 +1,7 @@
 {
-  "version": "1.5.10",
-  "changelog": "【1.5.10 更新】\n1. 修复京东号池点击「打开」后列表不自动刷新、账号状态显示滞后的问题\n2. 打开失败时显示具体错误提示",
-  "download_url": "https://github.com/jamy411/douduola-updates/releases/download/v1.5.10/app_v1.5.10.zip",
-  "sha256": "4e82a6699d153511bfa3e814137dc6e6f686115ed18ce2b3d8d00d1c07446e87",
+  "version": "1.5.11",
+  "changelog": "优化系统稳定性及更新体验。",
+  "download_url": "https://github.com/jamy411/douduola-updates/releases/download/v1.5.11/app_v1.5.11.zip",
+  "sha256": "2a54f3f22179f2aa7b17d566c7fe25e05fc6d71cee922e802609710444371d45",
   "is_full": false
 }
