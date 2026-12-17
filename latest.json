@@ -1,7 +1,7 @@
 {
-  "version": "1.7.0",
-  "changelog": "优化系统稳定性及更新体验。",
-  "download_url": "https://github.com/jamy411/douduola-updates/releases/download/v1.7.0/app_v1.7.0.zip",
-  "sha256": "caf0e8fc2fe9b8ac1d15a46fc9616885790434d93609969dd3c278ab06389377",
+  "version": "1.7.1",
+  "changelog": "1. 优化自动更新检测与下载机制，减少偶发更新超时，提升弱网环境下的更新成功率\n2. 启动检测改为 3 秒可见窗口：超时自动收起到后台继续检测，两轮失败后暂停并改为每小时自动重试\n3. 后台发现新版本时在右下角悬浮提醒，点击可直达设置页的版本更新卡片，直接查看更新内容并更新\n4. 更新包下载增加文件校验与失败重试，下载失败可在左下角或设置页一键重试",
+  "download_url": "https://github.com/jamy411/douduola-updates/releases/download/v1.7.1/app_v1.7.1.zip",
+  "sha256": "66fbea8ffcf8359d1745b659f4d99db15ddfa29f6b54a22eba0379520c1d1b9a",
   "is_full": false
 }
