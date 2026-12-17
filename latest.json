@@ -1,10 +1,29 @@
 {
-  "version": "1.7.4",
-  "changelog": "1. 更新检测与下载新增 CNB 首选通道：优先从 CNB 获取更新信息与更新包，国内网络下检测更快、下载更稳\n2. GitHub 通道保留为备用：CNB 请求失败或下载失败时自动回退到 GitHub 镜像节点，双通道互相兜底\n3. 发版工具同步双发 CNB 与 GitHub，两处 latest.json 自动保持一致",
-  "download_url": "https://github.com/jamy411/douduola-updates/releases/download/v1.7.4/app_v1.7.4.zip",
-  "sha256": "54e3f46387208b7a119764dd4e520a5f7f6c047d3b215f033870002757a85440",
-  "is_full": false,
+  "version": "1.7.5",
+  "changelog": "1. 首页恢复「素材库」入口：可浏览人物/场景素材，并一键添加到人物素材库\n2. 更新机制全面升级：支持文件级增量更新，以后更新只下载有变化的文件，更快更省流量\n3. 优化更新安装流程：多包按顺序自动校验与应用，不影响您的账号数据、素材和项目文件",
+  "package_type": "hot",
+  "from_version": "1.7.4",
+  "download_url": "https://github.com/jamy411/douduola-updates/releases/download/v1.7.5/app_v1.7.5.zip",
   "fallback_urls": [
-    "https://cnb.cool/jamy411/douduola-updates/-/releases/download/v1.7.4/app_v1.7.4.zip"
+    "https://cnb.cool/jamy411/douduola-updates/-/releases/download/v1.7.5/app_v1.7.5.zip"
+  ],
+  "sha256": "0970caaef3c9a324e3d324d5dddd783fff1c781956d82e31324ae0be7eee614a",
+  "size": 793825,
+  "is_full": false,
+  "chain": [
+    {
+      "version": "1.7.5",
+      "from_version": "1.7.4",
+      "type": "hot",
+      "package_type": "hot",
+      "asset": "app_v1.7.5.zip",
+      "download_url": "https://github.com/jamy411/douduola-updates/releases/download/v1.7.5/app_v1.7.5.zip",
+      "fallback_urls": [
+        "https://cnb.cool/jamy411/douduola-updates/-/releases/download/v1.7.5/app_v1.7.5.zip"
+      ],
+      "sha256": "0970caaef3c9a324e3d324d5dddd783fff1c781956d82e31324ae0be7eee614a",
+      "size": 793825,
+      "time": "2026-12-17 21:47:27"
+    }
   ]
 }
