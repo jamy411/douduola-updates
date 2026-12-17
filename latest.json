@@ -1,7 +1,10 @@
 {
-  "version": "1.7.3",
-  "changelog": "1. 默认模型更新：新增 glm-4.7-flash（主力文本生成）、glm-z1-flash（推理增强）、glm-4.6v-flash（新版看图提取），保留 glm-4-flash、glm-4v-flash，默认文本模型升级为 glm-4.7-flash\n2. 移除已下线的旧模型 glm-5.3-flash / glm-5.3-flashx，升级后自动清理旧配置（保留 API Key 和提示词），当前模型自动切换为新默认模型\n3. 「API 接口与模型配置」窗口整体放大，模型下拉菜单可完整展开，编辑分组列表同步加大\n4. 所有模型下拉选项后显示用途说明，API 设置、视觉成片、广告短片选模型时一目了然\n5. 视觉成片与广告短片的「视觉提取模型」支持在 glm-4v-flash 与 glm-4.6v-flash 之间切换，选好后自动记忆",
-  "download_url": "https://github.com/jamy411/douduola-updates/releases/download/v1.7.3/app_v1.7.3.zip",
-  "sha256": "ace3fd1c24b8729da4525d9ec34b0df8042cd15df2efe090676e56272fe79872",
-  "is_full": false
+  "version": "1.7.4",
+  "changelog": "1. 更新检测与下载新增 CNB 首选通道：优先从 CNB 获取更新信息与更新包，国内网络下检测更快、下载更稳\n2. GitHub 通道保留为备用：CNB 请求失败或下载失败时自动回退到 GitHub 镜像节点，双通道互相兜底\n3. 发版工具同步双发 CNB 与 GitHub，两处 latest.json 自动保持一致",
+  "download_url": "https://github.com/jamy411/douduola-updates/releases/download/v1.7.4/app_v1.7.4.zip",
+  "sha256": "54e3f46387208b7a119764dd4e520a5f7f6c047d3b215f033870002757a85440",
+  "is_full": false,
+  "fallback_urls": [
+    "https://cnb.cool/jamy411/douduola-updates/-/releases/download/v1.7.4/app_v1.7.4.zip"
+  ]
 }
