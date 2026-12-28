@@ -1,14 +1,14 @@
 {
-  "version": "1.7.5",
-  "changelog": "1. 首页恢复「素材库」入口：可浏览人物/场景素材，并一键添加到人物素材库\n2. 更新机制全面升级：支持文件级增量更新，以后更新只下载有变化的文件，更快更省流量\n3. 优化更新安装流程：多包按顺序自动校验与应用，不影响您的账号数据、素材和项目文件",
-  "package_type": "hot",
-  "from_version": "1.7.4",
-  "download_url": "https://github.com/jamy411/douduola-updates/releases/download/v1.7.5/app_v1.7.5.zip",
+  "version": "1.7.6",
+  "changelog": "修复了批量按钮失效。修复了号池逻辑。新功能内容+还在开发中，先不要去尝试。",
+  "package_type": "normal",
+  "from_version": "1.7.5",
+  "download_url": "https://github.com/jamy411/douduola-updates/releases/download/v1.7.6/patch_v1.7.6.zip",
   "fallback_urls": [
-    "https://cnb.cool/jamy411/douduola-updates/-/releases/download/v1.7.5/app_v1.7.5.zip"
+    "https://cnb.cool/jamy411/douduola-updates/-/releases/download/v1.7.6/patch_v1.7.6.zip"
   ],
-  "sha256": "0970caaef3c9a324e3d324d5dddd783fff1c781956d82e31324ae0be7eee614a",
-  "size": 793825,
+  "sha256": "d5a7b9dbf2e3e10d2e65af0240bf49d0aaf12109fc2a2d089a28c92e4c546daf",
+  "size": 17299828,
   "is_full": false,
   "chain": [
     {
@@ -17,13 +17,27 @@
       "type": "hot",
       "package_type": "hot",
       "asset": "app_v1.7.5.zip",
-      "download_url": "https://github.com/jamy411/douduola-updates/releases/download/v1.7.5/app_v1.7.5.zip",
+      "download_url": "https://cnb.cool/jamy411/douduola-updates/-/releases/download/v1.7.5/app_v1.7.5.zip",
       "fallback_urls": [
-        "https://cnb.cool/jamy411/douduola-updates/-/releases/download/v1.7.5/app_v1.7.5.zip"
+        "https://github.com/jamy411/douduola-updates/releases/download/v1.7.5/app_v1.7.5.zip"
       ],
       "sha256": "0970caaef3c9a324e3d324d5dddd783fff1c781956d82e31324ae0be7eee614a",
       "size": 793825,
-      "time": "2026-12-17 21:47:27"
+      "time": "2026-12-17 21:47:20"
+    },
+    {
+      "version": "1.7.6",
+      "from_version": "1.7.5",
+      "type": "normal",
+      "package_type": "normal",
+      "asset": "patch_v1.7.6.zip",
+      "download_url": "https://github.com/jamy411/douduola-updates/releases/download/v1.7.6/patch_v1.7.6.zip",
+      "fallback_urls": [
+        "https://cnb.cool/jamy411/douduola-updates/-/releases/download/v1.7.6/patch_v1.7.6.zip"
+      ],
+      "sha256": "d5a7b9dbf2e3e10d2e65af0240bf49d0aaf12109fc2a2d089a28c92e4c546daf",
+      "size": 17299828,
+      "time": "2026-12-28 12:42:38"
     }
   ]
 }
