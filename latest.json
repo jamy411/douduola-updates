@@ -1,14 +1,14 @@
 {
-  "version": "1.7.6",
-  "changelog": "修复了批量按钮失效。修复了号池逻辑。新功能内容+还在开发中，先不要去尝试。",
+  "version": "1.7.7",
+  "changelog": "数字人任务表格排版统一对齐；口播文案改为一次生成3条可切换、更贴合商品标题；出视频默认手动发送。修复了若干已知bug。",
   "package_type": "normal",
-  "from_version": "1.7.5",
-  "download_url": "https://github.com/jamy411/douduola-updates/releases/download/v1.7.6/patch_v1.7.6.zip",
+  "from_version": "1.7.6",
+  "download_url": "https://github.com/jamy411/douduola-updates/releases/download/v1.7.7/patch_v1.7.7.zip",
   "fallback_urls": [
-    "https://cnb.cool/jamy411/douduola-updates/-/releases/download/v1.7.6/patch_v1.7.6.zip"
+    "https://cnb.cool/jamy411/douduola-updates/-/releases/download/v1.7.7/patch_v1.7.7.zip"
   ],
-  "sha256": "d5a7b9dbf2e3e10d2e65af0240bf49d0aaf12109fc2a2d089a28c92e4c546daf",
-  "size": 17299828,
+  "sha256": "0d46fdbc46df90e0082a83cfe62cfcb331b97c8c870204d4b82deac8c93bce18",
+  "size": 13296411,
   "is_full": false,
   "chain": [
     {
@@ -31,13 +31,27 @@
       "type": "normal",
       "package_type": "normal",
       "asset": "patch_v1.7.6.zip",
-      "download_url": "https://github.com/jamy411/douduola-updates/releases/download/v1.7.6/patch_v1.7.6.zip",
+      "download_url": "https://cnb.cool/jamy411/douduola-updates/-/releases/download/v1.7.6/patch_v1.7.6.zip",
       "fallback_urls": [
-        "https://cnb.cool/jamy411/douduola-updates/-/releases/download/v1.7.6/patch_v1.7.6.zip"
+        "https://github.com/jamy411/douduola-updates/releases/download/v1.7.6/patch_v1.7.6.zip"
       ],
       "sha256": "d5a7b9dbf2e3e10d2e65af0240bf49d0aaf12109fc2a2d089a28c92e4c546daf",
       "size": 17299828,
-      "time": "2026-12-28 12:42:38"
+      "time": "2026-12-28 12:42:03"
+    },
+    {
+      "version": "1.7.7",
+      "from_version": "1.7.6",
+      "type": "normal",
+      "package_type": "normal",
+      "asset": "patch_v1.7.7.zip",
+      "download_url": "https://github.com/jamy411/douduola-updates/releases/download/v1.7.7/patch_v1.7.7.zip",
+      "fallback_urls": [
+        "https://cnb.cool/jamy411/douduola-updates/-/releases/download/v1.7.7/patch_v1.7.7.zip"
+      ],
+      "sha256": "0d46fdbc46df90e0082a83cfe62cfcb331b97c8c870204d4b82deac8c93bce18",
+      "size": 13296411,
+      "time": "2026-12-31 02:36:32"
     }
   ]
 }
